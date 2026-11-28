@@ -12,10 +12,11 @@ void expect_color(Color color, uint8_t r, uint8_t g, uint8_t b) {
 
 int main() {
   const light::ESPColorCorrection correction;
-  // RGB, GRB and BRG, each with both WW/CW orders as accepted by light.py.
-  const std::array<std::array<uint8_t, 5>, 6> orders{{
+  // RGB, GRB and BRG, each with both WW/CW orders, plus the custom WWGRBCW layout.
+  const std::array<std::array<uint8_t, 5>, 7> orders{{
       {{0, 1, 2, 3, 4}}, {{0, 1, 2, 4, 3}}, {{1, 0, 2, 3, 4}},
       {{1, 0, 2, 4, 3}}, {{1, 2, 0, 3, 4}}, {{1, 2, 0, 4, 3}},
+      {{2, 1, 3, 0, 4}},
   }};
   for (const auto &order : orders) {
     WS2805ColorAccessor accessor(correction);
@@ -75,5 +76,5 @@ int main() {
     expect_color(accessor.get(1), 0, 0, 0);
     assert(pixels == before);
   }
-  std::cout << "WS2805 accessor: all 6 channel orders, stride, whites, correction and lifecycle passed\n";
+  std::cout << "WS2805 accessor: all 7 channel orders, stride, whites, correction and lifecycle passed\n";
 }

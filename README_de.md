@@ -62,7 +62,7 @@ Komponentenversionen **ab 0.6.8** unterstützen die von **ESPHome 2026.11.0** ve
 | :--- | :--- |
 | `pin` | Erforderlicher Daten-GPIO |
 | `num_leds` | Erforderliche positive LED-Anzahl |
-| `channel_order` | `GRBWWCW`; außerdem `RGBWWCW`, `RGBCWWW`, `GRBCWWW`, `BRGWWCW`, `BRGCWWW` |
+| `channel_order` | `GRBWWCW`; außerdem `RGBWWCW`, `RGBCWWW`, `GRBCWWW`, `BRGWWCW`, `BRGCWWW`; `CUSTOM` für `WWGRBCW` |
 | `color_interlock` | `false` |
 | `constant_brightness` | `false` |
 | `cold_white_color_temperature` | `153 mireds` |

@@ -62,7 +62,7 @@ Component versions **0.6.8 and newer** support the color-accessor API used by **
 | :--- | :--- |
 | `pin` | Required data GPIO |
 | `num_leds` | Required positive LED count |
-| `channel_order` | `GRBWWCW`; also `RGBWWCW`, `RGBCWWW`, `GRBCWWW`, `BRGWWCW`, `BRGCWWW` |
+| `channel_order` | `GRBWWCW`; also `RGBWWCW`, `RGBCWWW`, `GRBCWWW`, `BRGWWCW`, `BRGCWWW`; use `CUSTOM` for `WWGRBCW` |
 | `color_interlock` | `false` |
 | `constant_brightness` | `false` |
 | `cold_white_color_temperature` | `153 mireds` |

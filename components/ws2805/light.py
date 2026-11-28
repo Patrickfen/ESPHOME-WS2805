@@ -29,7 +29,7 @@ CHANNEL_ORDERS = {
     "GRBCWWW": (1, 0, 2, 4, 3),
     "BRGWWCW": (1, 2, 0, 3, 4),
     "BRGCWWW": (1, 2, 0, 4, 3),
-    "CUSTOM": (3, 1, 0, 2, 4),
+    "CUSTOM": (2, 1, 3, 0, 4),
 }
 
 CODEOWNERS = ["@BabeinlovexD"]

@@ -94,3 +94,10 @@ def test_validate_rmt_usage(setup_mocks, variant, max_instances, expected_error)
     with pytest.raises(MockInvalid) as excinfo:
         ws2805_light.validate_rmt_usage(config)
     assert expected_error in str(excinfo.value)
+
+
+def test_custom_channel_order_matches_wwgrbcw(setup_mocks):
+    sys.path.append("components")
+    import ws2805.light as ws2805_light
+
+    assert ws2805_light.CHANNEL_ORDERS["CUSTOM"] == (2, 1, 3, 0, 4)

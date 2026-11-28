@@ -37,7 +37,7 @@ light:
 ```
 
 - `num_leds` is the positive number of WS2805 pixels, each with five channels.
-- `channel_order` must match the strip. Supported orders are `RGBWWCW`, `RGBCWWW`, `GRBWWCW`, `GRBCWWW`, `BRGWWCW` and `BRGCWWW`; the default is `GRBWWCW`.
+- `channel_order` must match the strip. Supported orders are `RGBWWCW`, `RGBCWWW`, `GRBWWCW`, `GRBCWWW`, `BRGWWCW` and `BRGCWWW`; the default is `GRBWWCW`. Use `CUSTOM` for the `WWGRBCW` byte order.
 - `color_interlock: true` makes RGB and white output mutually exclusive. It does not measure current, limit power or provide thermal protection.
 - `constant_brightness` controls the balancing of the two white channels through ESPHome's RGBWW conversion. With `false`, each white share is scaled independently. With `true`, the combined white output is balanced according to the stronger white share. This setting does not throttle RGB or enforce a power limit.
 - The cold/warm color-temperature settings describe the strip's white endpoints. Defaults are `153 mireds` (about 6500 K) and `500 mireds` (about 2000 K).
